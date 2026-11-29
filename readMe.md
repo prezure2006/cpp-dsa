@@ -26,10 +26,10 @@ Kumar K Amazon
 [x] Recursion
 [x] Linked List
 [x] Bit manipulation
+[x] STL
 [] Greedy Algorithms
 [] Two pointer and Sliding Window
 [] OOPS
-[] STL
 
 [] Stack and Queue
 
