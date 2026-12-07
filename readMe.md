@@ -50,3 +50,7 @@ TempLate for solving problems
 - **Time/Space:** O(n log n) / O(n)
 
 ### Problems Done more than 200+ on different platforms
+
+#### Revision Problems
+
+1. Jump Game 2(Greedy)

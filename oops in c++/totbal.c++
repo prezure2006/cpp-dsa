@@ -38,7 +38,7 @@ int main (){
     customer a1;
     customer a2;
    customer a3;
-//funtion to access static variable from private section
+//function to access static variable from private section
    customer::display_tot();
      return 0;
 }
