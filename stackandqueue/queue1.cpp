@@ -10,7 +10,7 @@ int main() {
  gp.pop();// removes front element
  gp.empty();// checks that if a queue is empty
  gp.size();// finds the size of the queue
-gp.peek();
+
 //  cout<<gp.front()<<endl;// takes O(1)time
 //  cout<<gp.back()<<endl;// takes O(1)time
 //  for (queue<int> temp = gp; !temp.empty(); temp.pop())
