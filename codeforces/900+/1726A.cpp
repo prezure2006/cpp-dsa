@@ -11,18 +11,24 @@ int main() {
     while (t--) {
         int n ;
         cin>> n;
-        vector<int> arr(n);
-        for(int i =0;i<n;i++){
+        vector<long long> arr(n);
+        for(long long i =0;i<n;i++){
           cin>> arr[i];
         }
-       
-        sort(arr.begin(),arr.end());
- if(n ==1 ){
-          cout<<0<<"\n";
-        }else{
-          cout<<arr[n-1] - arr[0]<<"\n";
+        long long answer = arr[n-1] -arr[0];
+        // c-1
+        for(int i =1;i<n;i++){
+answer = max(arr[i] -arr[0], answer);
         }
-    }
+        for(int i =0;i<n-1;i++){
+          answer = max(answer, arr[n-1] -arr[i]);
+        }
+        for(int i =0;i<n-1;i++){
+          answer = max(answer, arr[i] -arr[i+1]);
+
+        }
+        cout<<answer<<endl;
+      }
 
     return 0;
 }
