@@ -9,26 +9,41 @@ int main()
   cin >> num;
   string ans = "";
   int n = num.size();
-
+  // Number should always be in increasing order
   for (int i = 0; i < n; i++)
   {
-
-    while (ans.length() > 0 && ans.back() >= num[i] && k > 0)
+    while (ans.length() > 0 && ans.back() > num[i] && k > 0)
     {
       ans.pop_back();
       k--;
     }
-    if (ans.length() > 0 || ans[i] != '0')
-    {
-      ans.push_back(num[i]);
-    }
+
+    ans.push_back(num[i]);
   }
+  // means the no was already in decreasing order and k is left
   while (k > 0)
   {
     ans.pop_back();
     k--;
   }
-  cout << ans;
+  // Zero Removal
+  int in = 0;
 
+  for (int i = 0; i < n; i++)
+  {
+    if (ans[i] != '0')
+    {
+      in = i;
+      break;
+    }
+  }
+
+  // Pushing that to finalessema
+  string finalAns = "";
+  for (int i = in; i < n; i++)
+  {
+    finalAns += ans[i];
+  }
+  cout << finalAns << endl;
   return 0;
 }
