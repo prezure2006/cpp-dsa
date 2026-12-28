@@ -23,40 +23,46 @@ using namespace std;
 //     }
 //   }
 //   }
-  
+
 // }
 // for(int i =0;i<n;i++){
 //     cout<<ans[i]<<" ";
 //   }
 //     return 0;
 // }
-int main(){
-  int n ;
-cin>> n;
-vector<int> arr(n);
-for (int i =0;i<n;i++){
-  cin>> arr[i];
+int main()
+{
+  int n;
 
-}
-vector<int> ans(n);
-ans[0] =-1;
-stack <int> st;
-st.push(arr[0]);
-for(int i=1;i<n;i++){
-  while(!st.empty() && arr[i] >st.top() ){
-    st.pop();
+  cin >> n;
+  vector<int> arr(n);
+  for (int i = 0; i < n; i++)
+  {
+    cin >> arr[i];
   }
-  if(st.empty()){
-    ans[i] = -1;
-
-  }else{
-    ans[i]= st.top();
-    st.push(arr[i]);
+  vector<int> ans(n);
+  ans[0] = -1;
+  stack<int> st;
+  st.push(arr[0]);
+  for (int i = 1; i < n; i++)
+  {
+    while (!st.empty() && arr[i] > st.top())
+    {
+      st.pop();
+    }
+    if (st.empty())
+    {
+      ans[i] = -1;
+    }
+    else
+    {
+      ans[i] = st.top();
+      st.push(arr[i]);
+    }
   }
-
-}
-for(int i =0;i<n;i++){
-    cout<<ans[i]<<" ";
+  for (int i = 0; i < n; i++)
+  {
+    cout << ans[i] << " ";
   }
 
   return 0;
